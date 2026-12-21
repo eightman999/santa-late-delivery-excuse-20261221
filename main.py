@@ -1,7 +1,7 @@
 import os
 from pathlib import Path
 
-TEXT = "Sorry I'm late: your chimney had a new security camera, and I had to explain the beard to it three times."
+TEXT = "Sorry I'm late - your smart doorbell flagged a bearded intruder, and I spent an hour proving the reindeer were my vehicle."
 
 
 def main():
